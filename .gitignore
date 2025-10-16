@@ -47,3 +47,9 @@ coverage/
 # Temporary folders
 tmp/
 temp/
+
+# Project specific folders to ignore
+backup/
+.kiro/
+brote/
+docs/
