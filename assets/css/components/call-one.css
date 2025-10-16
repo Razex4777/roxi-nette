@@ -1,0 +1,109 @@
+/*--------------------------------------------------------------
+# Call One
+--------------------------------------------------------------*/
+
+.call-one {
+  position: relative;
+  display: block;
+  background-color: #ffa400;
+  z-index: 1;
+}
+
+.call-one-shape-1 {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 205px;
+  width: 565px;
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+  opacity: .60;
+  z-index: -1;
+}
+
+.call-one-shape-2 {
+  position: absolute;
+  top: 0;
+  right: 190px;
+  bottom: 0;
+  width: 565px;
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+  opacity: .60;
+  z-index: -1;
+}
+
+.call-one__inner {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  padding: 60px 0;
+}
+
+.call-one__text {
+  font-size: 34px;
+  color: var(--brote-white);
+  font-weight: 700;
+  line-height: 46px;
+}
+
+.call-one__call-number a {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  background-color: var(--brote-base);
+  font-size: 20px;
+  color: var(--brote-white);
+  font-weight: 700;
+  padding-top: 3px;
+  padding-bottom: 4px;
+  padding-left: 4px;
+  padding-right: 40px;
+  border-radius: 30px;
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.call-one__call-number a:hover {
+  background-color: var(--brote-white);
+  color: var(--brote-base);
+}
+
+.call-one__call-number a i {
+  height: 53px;
+  width: 53px;
+  background-color: #0a2e99;
+  border-radius: 50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-right: 20px;
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.call-one__call-number a:hover i {
+  background-color: var(--brote-primary);
+  color: var(--brote-white);
+}
+

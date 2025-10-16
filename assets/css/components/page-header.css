@@ -1,0 +1,113 @@
+/*--------------------------------------------------------------
+# Page Header
+--------------------------------------------------------------*/
+
+.page-header {
+  position: relative;
+  display: block;
+  padding: 111px 0 116px;
+  background-color: #eef0f6;
+  z-index: 1;
+  margin-top: -37px;
+}
+
+.page-header-bg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 1382px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+  z-index: -1;
+}
+
+.page-header-bg:before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 377px;
+  content: "";
+  background-image: -ms-linear-gradient(0deg, #eef0f6 0%, rgba(238, 240, 246, 0) 100%);
+}
+
+.page-header-bubble {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  -webkit-animation-name: zoomInOut;
+  animation-name: zoomInOut;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  -webkit-animation-name: zoomInOut2;
+  -webkit-animation-duration: 3s;
+  -webkit-animation-iteration-count: infinite;
+  -webkit-animation-timing-function: ease-in-out;
+  -moz-animation-name: zoomInOut2;
+  -moz-animation-duration: 3s;
+  -moz-animation-iteration-count: infinite;
+  -moz-animation-timing-function: ease-in-out;
+  -ms-animation-name: zoomInOut2;
+  -ms-animation-duration: 3s;
+  -ms-animation-iteration-count: infinite;
+  -ms-animation-timing-function: ease-in-out;
+  -o-animation-name: zoomInOut2;
+  -o-animation-duration: 3s;
+  -o-animation-iteration-count: infinite;
+  -o-animation-timing-function: ease-in-out;
+}
+
+.page-header-bubble img {
+  width: auto;
+}
+
+.page-header__inner {
+  position: relative;
+  display: block;
+  z-index: 15;
+}
+
+.page-header__inner h2 {
+  font-size: 40px;
+  color: var(--brote-base);
+  font-weight: 700;
+  line-height: 50px;
+}
+
+.thm-breadcrumb {
+  position: relative;
+  display: block;
+}
+
+.thm-breadcrumb li {
+  position: relative;
+  display: inline-block;
+  color: var(--brote-gray);
+  font-size: 14px;
+  font-weight: 500;
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.thm-breadcrumb li+li {
+  margin-left: 4px;
+}
+
+.thm-breadcrumb li a {
+  position: relative;
+  display: inline-block;
+  color: var(--brote-gray);
+  font-size: 14px;
+  font-weight: 500;
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.thm-breadcrumb li:hover a {
+  color: var(--brote-primary);
+}
+

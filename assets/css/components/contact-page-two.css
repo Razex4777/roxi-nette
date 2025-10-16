@@ -1,0 +1,98 @@
+/*--------------------------------------------------------------
+# Contact page  Two
+--------------------------------------------------------------*/
+
+.contact-page-two {
+  position: relative;
+  display: block;
+  padding: 120px 0 120px;
+}
+
+.contact-page-two__left {
+  position: relative;
+  display: block;
+}
+
+.contact-page-two__info {
+  position: relative;
+  display: block;
+  margin-top: 40px;
+}
+
+.contact-page-two__info li {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.contact-page-two__info li+li {
+  margin-top: 10px;
+}
+
+.contact-page-two__info li .icon {
+  height: 70px;
+  width: 70px;
+  background-color: var(--brote-primary);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  border-radius: 10px;
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.contact-page-two__info li:hover .icon {
+  background-color: var(--brote-base);
+}
+
+.contact-page-two__info li .icon span {
+  color: var(--brote-white);
+  font-size: 30px;
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.contact-page-two__info li:hover .icon span {
+  color: var(--brote-white);
+}
+
+.contact-page-two__info li .text {
+  margin-left: 20px;
+}
+
+.contact-page-two__info li .text p {
+  line-height: 28px;
+}
+
+.contact-page-two__info li .text p a {
+  font-size: 16px;
+  color: var(--brote-gray);
+  font-weight: 500;
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.contact-page-two__info li:hover .text p a {
+  color: var(--brote-primary);
+}
+
+.contact-page-two__info li .text h5 {
+  font-size: 20px;
+  color: var(--brote-base);
+  font-weight: 700;
+}
+
+.contact-page-two__info li .text h5 a {
+  color: var(--brote-base);
+}
+

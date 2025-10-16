@@ -140,11 +140,18 @@ body.boxed-wrapper .page-wrapper,
 }
 
 .services-one__single-inner {
-  background-color: #07298c;
+  background-color: rgba(10, 46, 153, 0.8);
+  border: 1px solid rgba(10, 46, 153, 0.4);
+  box-shadow: 0 5px 15px rgba(10, 46, 153, 0.15);
 }
 
 .services-one__single-top-bubble {
   background-image: url(../images/dark/service-bubble-1-1.png) !important;
+}
+
+.services-one__single:hover .services-one__single-top-bubble {
+  filter: hue-rotate(200deg) saturate(1.8) brightness(1.0) contrast(1.4);
+  opacity: 1;
 }
 
 .services-two:before,

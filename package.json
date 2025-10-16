@@ -16,6 +16,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "vite": "^7.1.10"
+    "vite": "^7.1.10",
+    "vite-plugin-html": "^3.2.2"
   }
 }

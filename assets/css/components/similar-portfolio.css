@@ -1,0 +1,14 @@
+/*--------------------------------------------------------------
+# Similar Portfolio
+--------------------------------------------------------------*/
+
+.similar-portfolio {
+  position: relative;
+  display: block;
+  padding: 0 0 140px;
+}
+
+.similar-portfolio .project-one__single {
+  margin-bottom: 30px;
+}
+

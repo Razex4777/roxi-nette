@@ -1,0 +1,19 @@
+/*--------------------------------------------------------------
+# Google Map
+--------------------------------------------------------------*/
+
+.google-map {
+  position: relative;
+  display: block;
+  background-color: #eef0f6;
+}
+
+.google-map__one {
+  position: relative;
+  display: block;
+  border: none;
+  height: 530px;
+  width: 100%;
+  mix-blend-mode: luminosity;
+}
+

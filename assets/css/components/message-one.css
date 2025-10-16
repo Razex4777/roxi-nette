@@ -1,0 +1,64 @@
+/*--------------------------------------------------------------
+# Message One
+--------------------------------------------------------------*/
+
+.message-one {
+  position: relative;
+  display: block;
+  background-color: #eef0f6;
+  padding: 120px 0 275px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.message-one-bg {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+  opacity: .20;
+  z-index: -1;
+}
+
+.message-one-bubble {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 746px;
+  width: 1497px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  -webkit-transform: translateX(-50%) translateY(-50%);
+  transform: translateX(-50%) translateY(-50%);
+  z-index: -1;
+}
+
+.message-one .container {
+  max-width: 770px;
+  width: 100%;
+}
+
+.message-one .comment-form__btn {
+  margin: 20px auto 0;
+  display: block;
+}
+
+.message-one .comment-form__input-box input[type="text"],
+.message-one .comment-form__input-box input[type="email"] {
+  background-color: var(--brote-white);
+  font-weight: 500;
+}
+
+.message-one .comment-form__input-box.text-message-box {
+  height: 190px;
+}
+
+.message-one .comment-form__input-box textarea {
+  background-color: var(--brote-white);
+  height: 190px;
+  font-weight: 500;
+}
+

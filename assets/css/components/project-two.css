@@ -1,0 +1,36 @@
+/*--------------------------------------------------------------
+# Project Two
+--------------------------------------------------------------*/
+
+.project-two {
+  position: relative;
+  display: block;
+  padding: 120px 0 90px;
+}
+
+.project-two__top {
+  position: relative;
+  display: block;
+}
+
+.project-two__top-left {
+  position: relative;
+  display: block;
+}
+
+.project-two__top-right {
+  position: relative;
+  display: block;
+  margin-left: 70px;
+  margin-top: 20px;
+}
+
+.project-two__bottom {
+  position: relative;
+  display: block;
+}
+
+.project-two__bottom .project-one__single {
+  margin-bottom: 30px;
+}
+

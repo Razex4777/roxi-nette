@@ -1,0 +1,104 @@
+/*--------------------------------------------------------------
+# # Error Page
+--------------------------------------------------------------*/
+
+.error-page {
+  position: relative;
+  display: block;
+  padding: 81px 0 170px;
+}
+
+.error-page__inner {
+  position: relative;
+  display: block;
+  margin-right: 33px;
+}
+
+.error-page__title-box {
+  position: relative;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.error-page__title {
+  position: relative;
+  display: inline-block;
+  font-size: 280px;
+  line-height: 280px;
+  font-weight: 400;
+  margin-bottom: 0;
+  color: var(--brote-primary);
+}
+
+.error-page__tagline {
+  font-size: 40px;
+  line-height: 49px;
+  margin-bottom: 12px;
+  font-weight: 400;
+  color: var(--brote-base);
+}
+
+.error-page__text {
+  font-size: 20px;
+}
+
+.error-page__form {
+  position: relative;
+  display: block;
+  margin: 56px 0px 20px;
+}
+
+.error-page__form-input {
+  position: relative;
+  display: block;
+  max-width: 510px;
+  width: 100%;
+  margin: 0 0 0;
+}
+
+.error-page__form input[type="search"] {
+  height: 60px;
+  width: 100%;
+  border: none;
+  outline: none;
+  background-color: #eef0f6;
+  font-size: 16px;
+  color: var(--brote-gray);
+  font-weight: 500;
+  padding-left: 50px;
+  padding-right: 75px;
+  border-radius: 30px;
+}
+
+.error-page__form button[type="submit"] {
+  background-color: transparent;
+  color: var(--brote-gray);
+  font-size: 22px;
+  position: absolute;
+  top: 0;
+  right: 0px;
+  bottom: 0;
+  width: 72px;
+  outline: none;
+  border: none;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding: 0;
+}
+
+.error-page__img {
+  position: relative;
+  display: block;
+  margin-left: -47px;
+  margin-right: -157px;
+  margin-top: -17px;
+}
+
+.error-page__img img {
+  width: 100%;
+}
+

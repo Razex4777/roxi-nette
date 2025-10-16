@@ -1,0 +1,142 @@
+/*--------------------------------------------------------------
+# Get To Know
+--------------------------------------------------------------*/
+
+.get-to-know {
+  position: relative;
+  display: block;
+  padding: 120px 0 120px;
+}
+
+.get-to-know-bubble {
+  position: absolute;
+  top: 90px;
+  right: 165px;
+}
+
+.get-to-know-bubble img {
+  width: auto;
+}
+
+.get-to-know__left {
+  position: relative;
+  display: block;
+  margin-left: 22px;
+  margin-right: 78px;
+}
+
+.get-to-know__img {
+  position: relative;
+  display: block;
+  border-radius: 10px;
+  z-index: 1;
+}
+
+.get-to-know__img:before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 21px;
+  right: 22px;
+  content: "";
+  background-color: var(--brote-primary);
+  border-radius: 10px;
+  z-index: -1;
+  -webkit-transform: rotate(6deg);
+  transform: rotate(6deg);
+}
+
+.get-to-know__img img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.get-to-know-shape-1 {
+  position: absolute;
+  left: 200px;
+  top: -52px;
+  border-radius: 50%;
+  background-color: #eef0f6;
+  width: 26px;
+  height: 26px;
+}
+
+.get-to-know-shape-2 {
+  position: absolute;
+  left: -50px;
+  bottom: 180px;
+  border-radius: 50%;
+  background-color: #1239ac;
+  width: 26px;
+  height: 26px;
+}
+
+.get-to-know__right {
+  position: relative;
+  display: block;
+}
+
+.get-to-know__right .section-title {
+  margin-bottom: 27px;
+}
+
+.get-to-know__text {
+  padding-bottom: 36px;
+}
+
+.get-to-know__points-box {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  margin-bottom: 46px;
+}
+
+.get-to-know__points {
+  position: relative;
+  display: block;
+  float: left;
+}
+
+.get-to-know__points li {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.get-to-know__points li+li {
+  margin-top: 10px;
+}
+
+.get-to-know__points li .icon {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.get-to-know__points li .icon span {
+  font-size: 15px;
+  color: var(--brote-primary);
+}
+
+.get-to-know__points li .text {
+  margin-left: 13px;
+}
+
+.get-to-know__points li .text p {
+  font-size: 18px;
+  color: var(--brote-base);
+  font-weight: 700;
+}
+
+.get-to-know__points--two {
+  margin-left: 75px;
+}
+

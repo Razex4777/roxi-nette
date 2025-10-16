@@ -1,0 +1,250 @@
+/*--------------------------------------------------------------
+# Welcome One
+--------------------------------------------------------------*/
+
+.welcome-one {
+  position: relative;
+  display: block;
+}
+
+.welcome-one__left {
+  position: relative;
+  display: block;
+  min-height: 644px;
+  margin-left: -375px;
+}
+
+.welcome-one__bg {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.welcome-one__main-box {
+  position: relative;
+  display: block;
+}
+
+.welcome-one__circle-one {
+  height: 510px;
+  width: 510px;
+  background-color: var(--brote-primary);
+  border-radius: 50%;
+  position: absolute;
+  top: 80px;
+  right: 50px;
+  z-index: 1;
+}
+
+.welcome-one__circle-one:before {
+  position: absolute;
+  top: 10px;
+  bottom: 0;
+  left: 9px;
+  right: 0;
+  content: "";
+  border-radius: 50%;
+  background-image: -ms-radial-gradient(50% 50%, circle closest-side, #0035d5 0%, #070066 100%);
+}
+
+.welcome-one__img-1 {
+  position: absolute;
+  top: -77px;
+  right: 75px;
+  z-index: 2;
+}
+
+.welcome-one__img-1 img {
+  width: auto;
+}
+
+.welcome-one__small-img-1 {
+  position: absolute;
+  -webkit-animation-duration: 4s;
+  animation-duration: 4s;
+  bottom: 31px;
+  left: -108px;
+}
+
+.welcome-one__small-img-1 img {
+  border-radius: 50%;
+  width: auto;
+  border: 6px solid var(--brote-white);
+  -webkit-box-shadow: 6.157px 7.88px 50px 0px rgba(12, 12, 12, 0.15);
+  box-shadow: 6.157px 7.88px 50px 0px rgba(12, 12, 12, 0.15);
+}
+
+.welcome-one__small-img-2 {
+  position: absolute;
+  -webkit-animation-duration: 6s;
+  animation-duration: 6s;
+  top: 210px;
+  right: -78px;
+}
+
+.welcome-one__small-img-2 img {
+  border-radius: 50%;
+  width: auto;
+  -webkit-box-shadow: 6.157px 7.88px 50px 0px rgba(12, 12, 12, 0.15);
+  box-shadow: 6.157px 7.88px 50px 0px rgba(12, 12, 12, 0.15);
+  border: 6px solid var(--brote-white);
+}
+
+.welcome-one__right {
+  position: relative;
+  display: block;
+  margin-left: 70px;
+}
+
+.welcome-one__right .section-title {
+  margin-bottom: 28px;
+}
+
+.welcome-one__text-1 {
+  font-size: 20px;
+  color: var(--brote-primary);
+  font-weight: 500;
+  line-height: 32px;
+}
+
+.welcome-one__text-2 {
+  line-height: 32px;
+  padding-top: 31px;
+  padding-bottom: 30px;
+}
+
+.welcome-one__points-box {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.welcome-one__points {
+  position: relative;
+  display: block;
+  float: left;
+}
+
+.welcome-one__points li {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.welcome-one__points li+li {
+  margin-top: 10px;
+}
+
+.welcome-one__points li .icon {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.welcome-one__points li .icon span {
+  font-size: 15px;
+  color: var(--brote-primary);
+}
+
+.welcome-one__points li .text {
+  margin-left: 13px;
+}
+
+.welcome-one__points li .text p {
+  font-size: 18px;
+  color: var(--brote-base);
+  font-weight: 700;
+}
+
+.welcome-one__points-two {
+  margin-left: 50px;
+}
+
+.welcome-one__btn-call-box {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-top: 46px;
+}
+
+.welcome-one__call-box {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-left: 20px;
+}
+
+.welcome-one__call-icon {
+  height: 60px;
+  width: 60px;
+  background-color: #eef0f6;
+  border-radius: 50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.welcome-one__call-icon:hover {
+  background-color: var(--brote-base);
+}
+
+.welcome-one__call-icon span {
+  position: relative;
+  display: inline-block;
+  font-size: 26px;
+  color: var(--brote-base);
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.welcome-one__call-icon:hover span {
+  color: var(--brote-white);
+}
+
+.welcome-one__call-content {
+  margin-left: 15px;
+}
+
+.welcome-one__call-sub-title {
+  font-size: 14px;
+}
+
+.welcome-one__call-number a {
+  color: var(--brote-base);
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.welcome-one__call-number a:hover {
+  color: var(--brote-primary);
+}
+

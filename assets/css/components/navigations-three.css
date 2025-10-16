@@ -1,0 +1,218 @@
+/*--------------------------------------------------------------
+# Navigations Three
+--------------------------------------------------------------*/
+
+.main-header-three {
+  position: relative;
+  display: block;
+}
+
+.main-menu-three {
+  margin-top: 0;
+  padding: 0 60px;
+}
+
+.main-menu-three__wrapper {
+  position: relative;
+  display: block;
+}
+
+.main-menu-three__left {
+  float: left;
+  display: block;
+}
+
+.main-menu-three__logo {
+  display: block;
+  float: left;
+  margin-right: 240px;
+  padding: 12px 0;
+}
+
+.main-menu-three__main-menu-three-box {
+  display: block;
+  float: left;
+}
+
+.main-menu-three__right {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  float: right;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.main-header-three__top-social {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-right: 60px;
+  padding: 48.5px 0;
+}
+
+.main-header-three__top-social a {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-size: 15px;
+  color: var(--brote-gray);
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.main-header-three__top-social a:hover {
+  color: var(--brote-base);
+}
+
+.main-header-three__top-social a+a {
+  margin-left: 30px;
+}
+
+.main-menu-three__search-call {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.main-menu-three__search-box {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-right: 30px;
+  padding: 44px 0;
+}
+
+.main-menu-three__search-box:before {
+  content: "";
+  position: absolute;
+  top: 36px;
+  bottom: 36px;
+  left: -30px;
+  width: 1px;
+  background-color: #e4e5ea;
+}
+
+.main-menu-three__search {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-size: 24px;
+  color: var(--brote-base);
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.main-menu-three__search:hover {
+  color: var(--brote-primary);
+}
+
+.main-menu-three__call {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding: 26px 0;
+}
+
+.main-menu-three__call-icon {
+  position: relative;
+  height: 60px;
+  width: 60px;
+  background-color: #eef0f6;
+  border-radius: 50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  font-size: 26px;
+  color: var(--brote-base);
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.main-menu-three__call-icon:hover {
+  color: var(--brote-white);
+  background-color: var(--brote-base);
+}
+
+.main-menu-three__call-content {
+  position: relative;
+  margin-left: 15px;
+  top: -4px;
+}
+
+.main-menu-three__call-sub-title {
+  font-size: 14px;
+}
+
+.main-menu-three__call-number {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 18px;
+}
+
+.main-menu-three__call-number a {
+  color: var(--brote-base);
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.main-menu-three__call-number a:hover {
+  color: var(--brote-primary);
+}
+
+.main-menu-three .main-menu__list>li>a,
+.stricky-header.main-menu-three .main-menu__list>li>a {
+  color: var(--brote-gray);
+  font-weight: 500;
+}
+
+.main-menu-three .main-menu__list>li.current>a,
+.main-menu-three .main-menu__list>li:hover>a,
+.stricky-header.main-menu-three .main-menu__list>li.current>a,
+.stricky-header.main-menu-three .main-menu__list>li:hover>a {
+  color: var(--brote-base);
+}
+
+.main-menu-three .main-menu__list>li,
+.stricky-header.main-menu-three .main-menu__list>li {
+  padding-top: 41px;
+  padding-bottom: 41px;
+}
+
+.stricky-header.main-menu-three {
+  margin-top: 0;
+  padding: 0 60px;
+}
+

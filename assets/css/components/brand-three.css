@@ -1,0 +1,14 @@
+/*--------------------------------------------------------------
+# Brand Three
+--------------------------------------------------------------*/
+
+.brand-three {
+  position: relative;
+  display: block;
+}
+
+.brand-three .brand-one__inner {
+  border-top: 0;
+  padding: 60px 0 116px;
+}
+

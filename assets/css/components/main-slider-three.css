@@ -1,0 +1,321 @@
+/*--------------------------------------------------------------
+# Main Slider Three
+--------------------------------------------------------------*/
+
+.main-slider-three {
+  position: relative;
+  display: block;
+  z-index: 1;
+}
+
+.main-slider-three .swiper-slide {
+  position: relative;
+  background-color: var(--brote-base);
+}
+
+.main-slider-three .container {
+  position: relative;
+  padding-top: 155px;
+  padding-bottom: 165px;
+  z-index: 30;
+}
+
+.main-slider-three .image-layer-three {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  -webkit-transform: scale(1);
+  transform: scale(1);
+  -webkit-transition: opacity 1500ms ease-in, -webkit-transform 7000ms ease;
+  transition: opacity 1500ms ease-in, -webkit-transform 7000ms ease;
+  transition: transform 7000ms ease, opacity 1500ms ease-in;
+  transition: transform 7000ms ease, opacity 1500ms ease-in, -webkit-transform 7000ms ease;
+  z-index: 1;
+}
+
+.main-slider-three .image-layer-three::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: rgba(0, 22, 89, 0.7);
+  z-index: 2;
+}
+
+.main-slider-three .swiper-slide-active .image-layer-three {
+  -webkit-transform: scale(1.15);
+  transform: scale(1.15);
+}
+
+.main-slider-three__content {
+  position: relative;
+  display: block;
+}
+
+.main-slider-three__title {
+  font-size: 90px;
+  line-height: 90px;
+  color: var(--brote-white);
+  font-weight: 700;
+  margin-bottom: 23px;
+  letter-spacing: -0.04em;
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transform: translateY(-120px);
+  transform: translateY(-120px);
+  -webkit-transition-delay: 1000ms;
+  transition-delay: 1000ms;
+  -webkit-transition: opacity 2000ms ease, -webkit-transform 2000ms ease;
+  transition: opacity 2000ms ease, -webkit-transform 2000ms ease;
+  transition: transform 2000ms ease, opacity 2000ms ease;
+  transition: transform 2000ms ease, opacity 2000ms ease, -webkit-transform 2000ms ease;
+}
+
+.main-slider-three__title span {
+  position: relative;
+  display: inline-block;
+}
+
+.main-slider-three__title span:before {
+  position: absolute;
+  bottom: 1px;
+  left: 6px;
+  right: 0;
+  background-image: url(../images/shapes/main-slider-three-shape-1.png);
+  background-repeat: no-repeat;
+  width: 223px;
+  height: 11px;
+  content: "";
+  z-index: -1;
+}
+
+.main-slider-three__text {
+  font-size: 18px;
+  color: var(--brote-white);
+  line-height: 36px;
+  opacity: .80;
+  padding-bottom: 38px;
+  visibility: hidden;
+  -webkit-transform: translateY(120px);
+  transform: translateY(120px);
+  -webkit-transition-delay: 1000ms;
+  transition-delay: 1000ms;
+  -webkit-transition: opacity 2000ms ease, -webkit-transform 2000ms ease;
+  transition: opacity 2000ms ease, -webkit-transform 2000ms ease;
+  transition: transform 2000ms ease, opacity 2000ms ease;
+  transition: transform 2000ms ease, opacity 2000ms ease, -webkit-transform 2000ms ease;
+}
+
+.main-slider-three__btn-box {
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transform: translateY(120px);
+  transform: translateY(120px);
+  -webkit-transition-delay: 1000ms;
+  transition-delay: 1000ms;
+  -webkit-transition: opacity 2000ms ease, -webkit-transform 2000ms ease;
+  transition: opacity 2000ms ease, -webkit-transform 2000ms ease;
+  transition: transform 2000ms ease, opacity 2000ms ease;
+  transition: transform 2000ms ease, opacity 2000ms ease, -webkit-transform 2000ms ease;
+}
+
+.main-slider-three__get-quote {
+  position: relative;
+  display: block;
+  margin-top: -467px;
+}
+
+.main-slider-three__get-quote-container {
+  position: relative;
+  display: block;
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.main-slider-three__get-quote-inner {
+  position: relative;
+  display: block;
+  max-width: 400px;
+  width: 100%;
+  float: right;
+  text-align: center;
+  background-color: var(--brote-primary);
+  border-radius: 30px;
+  padding: 43px 48px 50px;
+  z-index: 1;
+}
+
+.main-slider-three__get-quote-shape {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 238px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  opacity: .30;
+  z-index: -1;
+}
+
+.main-slider-three__get-quote-title {
+  font-size: 30px;
+  color: var(--brote-white);
+  font-weight: 700;
+  line-height: 36px;
+  margin-bottom: 22px;
+}
+
+.main-slider-three__get-quote-form {
+  position: relative;
+  display: block;
+}
+
+.main-slider-three__get-quote-input-box {
+  position: relative;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.main-slider-three__get-quote-input-box input[type="text"],
+.main-slider-three__get-quote-input-box input[type="email"] {
+  height: 60px;
+  width: 100%;
+  border: none;
+  outline: none;
+  color: var(--brote-gray);
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 30px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.main-slider-three__get-quote-btn {
+  border: none;
+}
+
+.main-slider-three__get-quote-btn:hover {
+  background-color: var(--brote-white);
+  color: var(--brote-base);
+}
+
+.main-slider-three__get-quote-btn:hover i {
+  background-color: var(--brote-base);
+  color: var(--brote-white);
+}
+
+.main-slider-three__get-quote-input-box .bootstrap-select:not([class*="col-"]):not([class*="form-control"]):not(.input-group-btn) {
+  position: relative;
+  display: block;
+  width: 100% !important;
+}
+
+.main-slider-three__get-quote-input-box .bootstrap-select>.dropdown-toggle::after {
+  display: none;
+}
+
+.main-slider-three__get-quote-input-box .bootstrap-select>.dropdown-toggle {
+  position: relative;
+  height: 60px;
+  outline: none !important;
+  border-radius: 30px;
+  border: 0;
+  background-color: rgba(var(--brote-white-rgb), 1) !important;
+  margin: 0;
+  padding: 0;
+  padding-left: 30px;
+  padding-right: 30px;
+  color: var(--brote-gray) !important;
+  font-size: 14px;
+  line-height: 60px;
+  font-weight: 500;
+  -webkit-box-shadow: none !important;
+  box-shadow: none !important;
+  background-repeat: no-repeat;
+  background-size: 14px 12px;
+  background-position: right 25.75px center;
+}
+
+.main-slider-three__get-quote-input-box .bootstrap-select>.dropdown-toggle:before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 30px;
+  font-family: "Font Awesome 5 Free";
+  content: "\f107";
+  font-weight: 900;
+  font-size: 14px;
+  color: var(--brote-gray);
+}
+
+.main-slider-three__get-quote-input-box .bootstrap-select .dropdown-menu>li>a {
+  padding: 14px 30px;
+  color: var(--brote-gray);
+  background: transparent;
+}
+
+.main-slider-three__get-quote-input-box .bootstrap-select .dropdown-menu>li.selected>a {
+  background: transparent;
+  color: var(--brote-gray);
+}
+
+.main-slider-three__get-quote-input-box .bootstrap-select .dropdown-menu>li>a:hover {
+  background: var(--brote-base);
+  color: var(--brote-white);
+  cursor: pointer;
+}
+
+.main-slider-three__get-quote-input-box .dropdown-menu {
+  background-color: var(--brote-white);
+  -webkit-box-shadow: 0px 10px 60px 0px rgba(0, 0, 0, 0.05);
+  box-shadow: 0px 10px 60px 0px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}
+
+.main-slider-three__get-quote-input-box .bootstrap-select .dropdown-menu>li+li>a {
+  border-top: 1px solid rgba(var(--brote-base-rgb), 0.1);
+}
+
+.main-slider-three .main-slider__nav {
+  top: 47%;
+  -webkit-transform: translateY(-50%) translateX(0);
+  transform: translateY(-50%) translateX(0);
+}
+
+.main-slider-three .swiper-slide-active .main-slider-three__title,
+.main-slider-three .swiper-slide-active .main-slider-three__btn-box {
+  visibility: visible;
+  opacity: 1;
+  -webkit-transform: translateY(0) translateX(0);
+  transform: translateY(0) translateX(0);
+}
+
+.main-slider-three .swiper-slide-active .main-slider-three__text {
+  visibility: visible;
+  opacity: .80;
+  -webkit-transform: translateY(0) translateX(0);
+  transform: translateY(0) translateX(0);
+}
+
+.main-slider-three .main-slider__nav .swiper-button-next,
+.main-slider-three .main-slider__nav .swiper-button-prev {
+  background-color: rgba(var(--brote-white-rgb), 0.3);
+  color: rgba(34, 70, 178, 0.7);
+}
+
+.main-slider-three .main-slider__nav .swiper-button-next:hover,
+.main-slider-three .main-slider__nav .swiper-button-prev:hover {
+  background-color: rgba(var(--brote-white-rgb), 1);
+  color: var(--brote-base);
+}
+

@@ -1,0 +1,14 @@
+/*--------------------------------------------------------------
+# Blog Page
+--------------------------------------------------------------*/
+
+.blog-page {
+  position: relative;
+  display: block;
+  padding: 120px 0 140px;
+}
+
+.blog-page .blog-one__single {
+  margin-bottom: 30px;
+}
+

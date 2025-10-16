@@ -1,0 +1,46 @@
+/*--------------------------------------------------------------
+# Brand One
+--------------------------------------------------------------*/
+
+.brand-one {
+  position: relative;
+  display: block;
+  z-index: 1;
+}
+
+.brand-one__inner {
+  position: relative;
+  display: block;
+  border-top: 2px solid #eef0f6;
+  padding: 60px 0 100px;
+}
+
+.brand-one__main-content {
+  position: relative;
+  display: block;
+}
+
+.brand-one__main-content .swiper-slide {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+
+.brand-one__main-content .swiper-slide img {
+  -webkit-transition: 500ms;
+  transition: 500ms;
+  -webkit-filter: grayscale(100%);
+  filter: grayscale(100%);
+}
+
+.brand-one__main-content .swiper-slide img:hover {
+  -webkit-filter: grayscale(0);
+  filter: grayscale(0);
+}
+

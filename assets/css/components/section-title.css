@@ -1,0 +1,39 @@
+/*--------------------------------------------------------------
+# Section Title
+--------------------------------------------------------------*/
+.section-title {
+  position: relative;
+  display: block;
+  margin-top: -9px;
+  margin-bottom: 47px;
+}
+
+.section-title__tagline {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  color: var(--brote-gray);
+  font-size: 16px;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  line-height: 30px;
+  margin-bottom: 3px;
+}
+
+.section-title__tagline::after {
+  content: '';
+  background-color: var(--brote-primary);
+  width: 20px;
+  height: 3px;
+  margin-left: 10px;
+}
+
+.section-title__title {
+  margin: 0;
+  color: var(--brote-base);
+  font-size: 50px;
+  line-height: 61px;
+  font-weight: 700;
+}
+

@@ -1,0 +1,156 @@
+/*--------------------------------------------------------------
+# Process
+--------------------------------------------------------------*/
+
+.process {
+  position: relative;
+  display: block;
+  padding: 0 0 90px;
+  z-index: 1;
+}
+
+.process__inner {
+  position: relative;
+  display: block;
+  counter-reset: count;
+  z-index: 1;
+}
+
+.process-line {
+  position: absolute;
+  top: -10px;
+  left: 168px;
+  z-index: -1;
+}
+
+.process-line img {
+  width: auto;
+}
+
+.process__single {
+  position: relative;
+  display: block;
+  text-align: center;
+  padding: 0 65px 0;
+  margin-bottom: 20px;
+}
+
+.process__icon-box {
+  position: relative;
+  display: block;
+  height: 142px;
+  width: 142px;
+  margin: 0 auto;
+}
+
+.process__icon {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  height: 142px;
+  width: 142px;
+  background-color: var(--brote-primary);
+  border-radius: 50%;
+  margin: 0 auto;
+  z-index: 1;
+}
+
+.process__icon span {
+  position: relative;
+  display: inline-block;
+  font-size: 65px;
+  color: var(--brote-base);
+  -webkit-transition: all 500ms linear;
+  transition: all 500ms linear;
+  -webkit-transition-delay: 0.1s;
+  transition-delay: 0.1s;
+  -webkit-transform: scale(1) rotateY(0deg);
+  transform: scale(1) rotateY(0deg);
+  z-index: 1;
+}
+
+.process__single:hover .process__icon span {
+  -webkit-transform: scale(0.9) rotateY(360deg);
+  transform: scale(0.9) rotateY(360deg);
+  color: var(--brote-primary);
+}
+
+.process-icon-shape {
+  position: absolute;
+  top: 5px;
+  bottom: 5px;
+  left: 5px;
+  right: 5px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  z-index: -1;
+}
+
+.process__count {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  background-color: var(--brote-base);
+  z-index: 2;
+}
+
+.process__count:before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  font-size: 20px;
+  line-height: 45px;
+  font-weight: 700;
+  counter-increment: count;
+  content: counters(count, ".", decimal-leading-zero);
+  -webkit-transition: all 200ms linear;
+  transition: all 200ms linear;
+  -webkit-transition-delay: 0.1s;
+  transition-delay: 0.1s;
+  font-family: var(--qutiiz-font-two);
+  color: var(--brote-white);
+}
+
+.process__content {
+  position: relative;
+  display: block;
+}
+
+.process__title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 29px;
+  margin-top: 34px;
+  margin-bottom: 17px;
+}
+
+.process__title a {
+  color: var(--brote-base);
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+}
+
+.process__title a:hover {
+  color: var(--brote-primary);
+}
+
+.process__single-two .process__count {
+  bottom: 0;
+  right: 0;
+  top: inherit;
+  left: inherit;
+}
+

@@ -1,0 +1,104 @@
+/*--------------------------------------------------------------
+# Testimonial Two
+--------------------------------------------------------------*/
+
+.testimonial-two {
+  position: relative;
+  display: block;
+  background-color: #eef0f6;
+  padding: 120px 0 312px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.testimonial-two-shape-1 {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-size: cover;
+  background-repeat: repeat;
+  background-position: center;
+  opacity: .20;
+  z-index: -1;
+}
+
+.testimonial-two-bubble {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1497px;
+  height: 746px;
+  background-size: cover;
+  background-position: center center;
+  -webkit-transform: translateX(-50%) translateY(-50%);
+  transform: translateX(-50%) translateY(-50%);
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+.testimonial-two-star-1 {
+  position: absolute;
+  top: -103px;
+  left: 288px;
+  z-index: -1;
+}
+
+.testimonial-two-star-1 img {
+  width: auto;
+}
+
+.testimonial-two-star-2 {
+  position: absolute;
+  top: 145px;
+  left: 55px;
+  z-index: -1;
+}
+
+.testimonial-two-star-2 img {
+  width: auto;
+}
+
+.testimonial-two-star-3 {
+  position: absolute;
+  bottom: 220px;
+  left: 225px;
+  z-index: -1;
+}
+
+.testimonial-two-star-3 img {
+  width: auto;
+}
+
+.testimonial-two-star-4 {
+  position: absolute;
+  top: 60px;
+  right: 435px;
+  z-index: -1;
+}
+
+.testimonial-two-star-4 img {
+  width: auto;
+}
+
+.testimonial-two-star-5 {
+  position: absolute;
+  bottom: 345px;
+  right: 120px;
+  z-index: -1;
+}
+
+.testimonial-two-star-5 img {
+  width: auto;
+}
+
+.testimonial-two__container {
+  position: relative;
+  display: block;
+  max-width: 1590px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+

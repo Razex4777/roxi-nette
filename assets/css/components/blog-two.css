@@ -1,0 +1,50 @@
+/*--------------------------------------------------------------
+# Blog Two
+--------------------------------------------------------------*/
+
+.blog-two {
+  position: relative;
+  display: block;
+  padding: 0 0 245px;
+  z-index: 1;
+}
+
+.blog-two:before {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  content: "";
+  background-color: #eef0f6;
+  height: 560px;
+  z-index: -1;
+}
+
+.blog-two-shape-1 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 560px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  opacity: .20;
+  z-index: -1;
+}
+
+.blog-two-shape-2 {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  height: 560px;
+  width: 1470px;
+  -webkit-transform: translateX(-50%);
+  transform: translateX(-50%);
+  z-index: -1;
+}
+
+.blog-two .blog-one__single {
+  margin-bottom: 30px;
+}
+

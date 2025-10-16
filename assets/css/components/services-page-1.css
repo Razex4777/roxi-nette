@@ -1,0 +1,14 @@
+/*--------------------------------------------------------------
+# Services Page 1
+--------------------------------------------------------------*/
+
+.services-page-1 {
+  position: relative;
+  display: block;
+  padding: 120px 0 140px;
+}
+
+.services-page-1 .services-two__single {
+  margin-bottom: 30px;
+}
+

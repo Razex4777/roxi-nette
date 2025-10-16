@@ -1,0 +1,47 @@
+/*--------------------------------------------------------------
+# Buttons
+--------------------------------------------------------------*/
+.thm-btn {
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-appearance: none;
+  outline: none !important;
+  background-color: var(--brote-base);
+  color: var(--brote-white);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding-left: 50px;
+  padding-right: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 30px;
+  -webkit-transition: all 0.5s linear;
+  transition: all 0.5s linear;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.thm-btn:hover {
+  background-color: var(--brote-primary);
+  color: var(--brote-white);
+}
+
+.thm-btn i {
+  height: 40px;
+  width: 40px;
+  background-color: var(--brote-primary);
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  margin-left: 15px;
+  -webkit-transition: all 0.5s linear;
+  transition: all 0.5s linear;
+}
+
+.thm-btn:hover i {
+  background-color: var(--brote-base);
+}
+

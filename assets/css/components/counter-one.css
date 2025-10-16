@@ -1,0 +1,133 @@
+/*--------------------------------------------------------------
+# Counter One
+--------------------------------------------------------------*/
+
+.counter-one {
+  position: relative;
+  display: block;
+  z-index: 2;
+}
+
+.counter-one__inner {
+  position: relative;
+  display: block;
+  background-color: var(--brote-base);
+  border-radius: 30px;
+  padding: 57px 60px 57px;
+  z-index: 1;
+}
+
+.counter-one-bg-1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 495px;
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: cover;
+  opacity: .20;
+  z-index: -1;
+}
+
+.counter-one-bg-2 {
+  position: absolute;
+  top: 0;
+  right: 10px;
+  bottom: 0;
+  width: 498px;
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: cover;
+  opacity: .20;
+  z-index: -1;
+}
+
+.counter-one__list {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+}
+
+.counter-one__list li {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.counter-one__icon {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  top: 4px;
+}
+
+.counter-one__icon span {
+  position: relative;
+  display: inline-block;
+  font-size: 64px;
+  color: #61ddff;
+  -webkit-transition: all 500ms linear;
+  transition: all 500ms linear;
+  -webkit-transition-delay: 0.1s;
+  transition-delay: 0.1s;
+  -webkit-transform: scale(1) rotateY(0deg);
+  transform: scale(1) rotateY(0deg);
+}
+
+.counter-one__list li:hover .counter-one__icon span {
+  -webkit-transform: scale(0.9) rotateY(360deg);
+  transform: scale(0.9) rotateY(360deg);
+}
+
+.counter-one__count-box {
+  margin-left: 20px;
+}
+
+.counter-one__count-box-inner {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.counter-one__count-box-inner h3 {
+  font-size: 36px;
+  color: var(--brote-white);
+  font-weight: 700;
+  line-height: 46px !important;
+  font-family: var(--brote-font) !important;
+}
+
+.counter-one__plus {
+  position: relative;
+  font-size: 20px;
+  color: var(--brote-primary);
+  top: 3px;
+}
+
+.counter-one__text {
+  color: #b1c2f5;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.counter-one .odometer-formatting-mark {
+  display: none;
+}
+

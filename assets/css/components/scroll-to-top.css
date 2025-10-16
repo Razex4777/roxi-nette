@@ -1,0 +1,35 @@
+/*--------------------------------------------------------------
+# Scroll To Top
+--------------------------------------------------------------*/
+.scroll-to-top {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  background: var(--brote-primary);
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  z-index: 99;
+  text-align: center;
+  -webkit-transition: all 0.4s ease;
+  transition: all 0.4s ease;
+  display: none;
+  border-radius: 50%;
+  -webkit-box-shadow: 0px 7px 14.72px 1.28px rgba(var(--brote-black-rgb), 0.17);
+  box-shadow: 0px 7px 14.72px 1.28px rgba(var(--brote-black-rgb), 0.17);
+}
+
+.scroll-to-top i {
+  color: var(--brote-white);
+  font-size: 20px;
+  line-height: 50px;
+}
+
+.scroll-to-top:hover {
+  background-color: var(--brote-base);
+}
+
+.scroll-to-top:hover i {
+  color: var(--brote-white);
+}
+

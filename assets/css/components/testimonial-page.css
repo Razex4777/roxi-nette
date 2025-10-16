@@ -1,0 +1,18 @@
+/*--------------------------------------------------------------
+# Testimonial Page
+--------------------------------------------------------------*/
+
+.testimonial-page {
+  position: relative;
+  display: block;
+  padding: 110px 0 141px;
+}
+
+.testimonial-page .container {
+  max-width: 1060px;
+}
+
+.testimonial-page .testimonial-one__single {
+  margin-bottom: 65px;
+}
+

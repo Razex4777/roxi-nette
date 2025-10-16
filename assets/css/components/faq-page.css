@@ -1,0 +1,24 @@
+/*--------------------------------------------------------------
+# FAq Page
+--------------------------------------------------------------*/
+
+.faq-page {
+  position: relative;
+  display: block;
+  padding: 120px 0 120px;
+}
+
+.faq-page__left {
+  position: relative;
+  display: block;
+}
+
+.faq-page__right {
+  position: relative;
+  display: block;
+}
+
+.faq-page__right .service-details__need-help {
+  margin-top: 0px;
+}
+

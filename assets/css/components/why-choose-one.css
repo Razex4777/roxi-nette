@@ -1,0 +1,203 @@
+/*--------------------------------------------------------------
+# Why Choose One
+--------------------------------------------------------------*/
+
+.why-choose-one {
+  position: relative;
+  display: block;
+  padding: 0 0 120px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.why-choose-one-shape-1 {
+  position: absolute;
+  top: -22px;
+  left: 0;
+  width: 1050px;
+  height: 760px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+  z-index: -1;
+}
+
+.why-choose-one__img {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.why-choose-one__img img {
+  width: auto;
+}
+
+.why-choose-one-bubble-1 {
+  position: absolute;
+  top: 90px;
+  left: 845px;
+}
+
+.why-choose-one-bubble-1 img {
+  width: auto;
+}
+
+.why-choose-one-bubble-2 {
+  position: absolute;
+  bottom: 171px;
+  left: 422px;
+  z-index: 1;
+}
+
+.why-choose-one-bubble-2 img {
+  width: auto;
+}
+
+.why-choose-one-bubble-3 {
+  position: absolute;
+  left: 40px;
+  bottom: 150px;
+}
+
+.why-choose-one-bubble-3 img {
+  width: auto;
+}
+
+.why-choosee-one__left {
+  position: relative;
+  display: block;
+  margin-top: 113px;
+}
+
+.why-choose-one__img-2 {
+  margin-left: 215px;
+}
+
+.why-choose-one__img-2 img {
+  width: auto;
+  border-radius: 50%;
+  -webkit-box-shadow: 6.157px 7.88px 50px 0px rgba(12, 12, 12, 0.15);
+  box-shadow: 6.157px 7.88px 50px 0px rgba(12, 12, 12, 0.15);
+  border: 10px solid var(--brote-white);
+}
+
+.why-choose-one__img-3 {
+  margin-left: 35px;
+  margin-top: 17px;
+}
+
+.why-choose-one__img-3 img {
+  width: auto;
+  border-radius: 50%;
+  -webkit-box-shadow: 6.157px 7.88px 50px 0px rgba(12, 12, 12, 0.15);
+  box-shadow: 6.157px 7.88px 50px 0px rgba(12, 12, 12, 0.15);
+  border: 15px solid var(--brote-white);
+}
+
+.why-choose-one__right {
+  position: relative;
+  display: block;
+  padding-top: 120px;
+}
+
+.why-choose-one__points {
+  position: relative;
+  display: block;
+}
+
+.why-choose-one__points li {
+  position: relative;
+  display: block;
+  padding-left: 80px;
+  border-bottom: 1px solid #d7d7d7;
+  padding-bottom: 42px;
+  margin-bottom: 50px;
+}
+
+.why-choose-one__points li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.why-choose-one__points li .icon {
+  position: absolute;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  height: 60px;
+  width: 60px;
+  background-color: #eef0f6;
+  border-radius: 50%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.why-choose-one__points li .icon:before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: "";
+  border-radius: 50%;
+  background-color: var(--brote-base);
+  -webkit-transform: scale(0);
+  transform: scale(0);
+  -webkit-transform-origin: center;
+  transform-origin: center;
+  -webkit-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+  -webkit-transition: all 0.4s cubic-bezier(0.62, 0.21, 0.45, 1.52);
+  transition: all 0.4s cubic-bezier(0.62, 0.21, 0.45, 1.52);
+  z-index: -1;
+}
+
+.why-choose-one__points li:hover .icon:before {
+  -webkit-transform: scaleX(1);
+  transform: scaleX(1);
+}
+
+.why-choose-one__points li .icon span {
+  position: relative;
+  display: inline-block;
+  font-size: 25px;
+  color: var(--brote-base);
+  -webkit-transition: all 500ms linear;
+  transition: all 500ms linear;
+  -webkit-transition-delay: 0.1s;
+  transition-delay: 0.1s;
+  -webkit-transform: scale(1);
+  transform: scale(1);
+}
+
+.why-choose-one__points li:hover .icon span {
+  -webkit-transform: scale(0.9);
+  transform: scale(0.9);
+  color: var(--brote-white);
+}
+
+.why-choose-one__points li .text {
+  position: relative;
+  display: block;
+  top: 3px;
+}
+
+.why-choose-one__points li .text h4 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 24px;
+  margin-bottom: 16px;
+}
+
+.why-choose-one__points li .text p {
+  line-height: 32px;
+}
+
